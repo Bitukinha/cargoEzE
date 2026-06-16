@@ -77,7 +77,6 @@ const K = {
   messages: "cargoo_messages",
 };
 
-// Seed mock freights if store is empty
 function seedFreights() {
   const existing = load<Freight[]>(K.freights, []);
   if (existing.length) return;

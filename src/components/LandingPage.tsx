@@ -22,7 +22,6 @@ const LandingPage = ({ onStart }: LandingPageProps) => {
       <div className="fixed top-4 right-4 z-50">
         <ThemeToggle />
       </div>
-      {/* Hero */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
         <img
           src={heroBg}
@@ -77,7 +76,6 @@ const LandingPage = ({ onStart }: LandingPageProps) => {
         </div>
       </section>
 
-      {/* Features */}
       <section className="py-12 sm:py-20 px-4 sm:px-6 bg-secondary/50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-4xl sm:text-5xl font-display text-center mb-4">
@@ -106,7 +104,6 @@ const LandingPage = ({ onStart }: LandingPageProps) => {
         </div>
       </section>
 
-      {/* CTA */}
       <section className="py-16 px-6 text-center">
         <div className="max-w-lg mx-auto bg-card border border-border rounded-2xl p-10 shadow-card">
           <h2 className="text-4xl font-display mb-2">

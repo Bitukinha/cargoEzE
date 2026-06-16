@@ -24,7 +24,6 @@ const DriverSwipeView = () => {
 
   useEffect(() => { load(); }, [load]);
 
-  // auto-reload when transportadora posts a new freight (cross-tab storage event)
   useEffect(() => {
     const handler = (e: StorageEvent) => {
       if (e.key === "cargoo_freights") load();

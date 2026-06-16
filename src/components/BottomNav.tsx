@@ -17,7 +17,6 @@ const BottomNav = ({ active, onNavigate, role }: BottomNavProps) => {
 
   return (
     <>
-      {/* Mobile: bottom bar */}
       <nav className="md:hidden fixed bottom-0 left-0 right-0 glass border-t border-border z-50">
         <div className="flex justify-around py-1">
           {tabs.map((tab) => {
@@ -38,7 +37,6 @@ const BottomNav = ({ active, onNavigate, role }: BottomNavProps) => {
         </div>
       </nav>
 
-      {/* Tablet/Desktop: left sidebar */}
       <nav className="hidden md:flex fixed left-0 top-0 bottom-0 z-50 glass border-r border-border flex-col pt-20 pb-4 w-20 lg:w-56">
         {tabs.map((tab) => {
           const isActive = active === tab.id;
